@@ -1,5 +1,9 @@
 {
   "standard": "http://9t9.info:8080",
   "premium": "http://selectiptv.xyz",
-  "whatsapp": ""
+  "whatsapp": "+92 300 8833299",
+  "version": 2,
+  "min_version": 1,
+  "apk": "https://mudassar-shah.github.io/iptv-apps-download/SelectIPTV.apk",
+  "notes": ""
 }
